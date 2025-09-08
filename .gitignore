@@ -1,0 +1,11 @@
+target/
+build/
+
+screenshots/
+test-output/
+cucumber-report/
+
+.project
+.classpath
+.settings/
+bin/
